@@ -1,5 +1,6 @@
-import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:riverpod_annotation/riverpod_annotation.dart';
 import 'package:riverpod_files/models/product.dart';
+part 'products_provider.g.dart';
 
 const List<Product> allProducts = [
   Product(id: '1', title: 'Groovy Shorts', price: 12, image: 'assets/products/shorts.png'),
@@ -36,9 +37,12 @@ const List<Product> allProducts = [
   Product(id: '8', title: 'Electric Guitar', price: 79, image: 'assets/products/guitar.png')
 ];
 
-final productsProvider = Provider((ref) => allProducts);
-
-final discountProductsProvider = Provider((ref) {
+@riverpod
+List<Product> discountProducts (ref) {
   return allProducts.where((product) => product.price < 30).toList();
-});
+}
 
+@riverpod
+List<Product> products(ref) {
+  return allProducts;
+}
