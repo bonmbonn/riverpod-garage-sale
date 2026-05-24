@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:riverpod_files/providers/cart_provider.dart';
+import 'package:riverpod_files/providers/cart_notifier.dart';
 import 'package:riverpod_files/providers/products_provider.dart';
 import 'package:riverpod_files/shared/cart_icon.dart';
 
@@ -10,7 +10,7 @@ class HomeScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final allProducts = ref.watch(productsProvider);
-    final cartProducts = ref.watch(cartNotifierProvider);
+    final cartProducts = ref.watch(cartProvider);
 
     return Scaffold(
       appBar: AppBar(
@@ -44,7 +44,7 @@ class HomeScreen extends ConsumerWidget {
                     Expanded(
                         child: TextButton(
                             onPressed: () {
-                              ref.read(cartNotifierProvider.notifier).removeProduct(allProducts[index]);
+                              ref.read(cartProvider.notifier).removeProduct(allProducts[index]);
                             },
                             child: const Text("Remove"))),
 
@@ -52,7 +52,7 @@ class HomeScreen extends ConsumerWidget {
                     Expanded(
                         child: TextButton(
                             onPressed: () {
-                              ref.read(cartNotifierProvider.notifier).addProduct(allProducts[index]);
+                              ref.read(cartProvider.notifier).addProduct(allProducts[index]);
                             },
                             child: const Text("Add to cart")))
                 ],
