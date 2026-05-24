@@ -1,16 +1,18 @@
-# riverpod_files
+# Riverpod Tutorial
 
-A new Flutter project.
+A Flutter project for learning [Riverpod](https://riverpod.dev/) state management, covering core concepts from providers to code generation.
 
-## Getting Started
+## Topics Covered
 
-This project is a starting point for a Flutter application.
+- `Provider` — read-only derived state
+- `NotifierProvider` — state + mutation methods
+- `@riverpod` annotation with code generation
+- `ref.watch` — subscribing widgets to providers
+- `ref.read` — one-shot reads inside callbacks
+- Home features: add/remove products to cart, update state
+- Cart feature: add/remove products, computed total
 
-A few resources to get you started if this is your first Flutter project:
+Credits: https://www.youtube.com/watch?v=4zDYqKEQcDQ&list=PL4cUxeGkcC9i88WGZ9eIfQUWRgPstLFLp&index=1
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="396" height="754" alt="image" src="https://github.com/user-attachments/assets/f82037c0-e439-4849-bf50-7faf092f3183" />
+<img width="396" height="754" alt="image" src="https://github.com/user-attachments/assets/0ab6d6bc-3424-4750-9fb4-96ed1aa2905c" />
